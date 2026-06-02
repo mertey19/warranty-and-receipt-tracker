@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Warranty Tracker icon">
+  <defs>
+    <linearGradient id="bg" x1="48" y1="32" x2="208" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14b8a6"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="#0f172a"/>
+  <rect x="18" y="18" width="220" height="220" rx="44" fill="url(#bg)"/>
+  <path d="M72 54h82l30 30v112a14 14 0 0 1-14 14H72a14 14 0 0 1-14-14V68a14 14 0 0 1 14-14Z" fill="#f8fafc" filter="url(#shadow)"/>
+  <path d="M154 54v28a8 8 0 0 0 8 8h22Z" fill="#ccfbf1"/>
+  <path d="M82 103h76M82 127h86M82 151h50" fill="none" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>
+  <path d="M156 137l38 16v26c0 27-16 45-38 52-22-7-38-25-38-52v-26Z" fill="#0f172a" opacity="0.94"/>
+  <path d="M139 181l12 12 25-31" fill="none" stroke="#5eead4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

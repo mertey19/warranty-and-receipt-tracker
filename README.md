@@ -2,10 +2,6 @@
 
 A production-style Java desktop application for managing product warranties, receipts, and purchase records. Keep track of what you bought, when warranties expire, and where your receipts are stored — all in one place.
 
-![Dashboard Screenshot](docs/screenshots/dashboard.png)
-
-> Screenshot placeholder — run the app and capture your dashboard for demo purposes.
-
 ## Features
 
 - **Product Management** — Track name, brand, model, serial number, category, store, purchase date, warranty, price, notes, receipts, and product images
